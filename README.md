@@ -9,7 +9,6 @@ My class work for [BIMM 143](https://bioboot.github.io/bimm143_W26/) At UC San D
 
 - [Data Visualization with ggplot](class05/class05.md)
 
-- [R Functions](Class06/Class06.md)
 
 - [Machine Learning](Class07/Class7_Machine_Learning.md)
 
