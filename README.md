@@ -18,7 +18,7 @@ My class work for [BIMM 143](https://bioboot.github.io/bimm143_W26/) At UC San D
 
 - [Structural Bioinformatics](Class10/Class10.md)
 
-- [Structural Bioinfomatics Using Alpha Fold](Class11/Class11.md)
+- [Structural Bioinformatics Using Alpha Fold](Class11/Class11.md)
 
 - [Genome informatics and high throughput sequencing](Class12/class12.md)
 
